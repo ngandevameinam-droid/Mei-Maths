@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEI MATHS - Learn Maths from Basic to Advanced</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { font-family: 'Comic Sans MS', cursive, sans-serif; background: linear-gradient(135deg, #74b9ff, #a29bfe); color: #2d3436; }
+        .hero { background: linear-gradient(135deg, #fdcb6e, #e17055); padding: 100px 0; text-align: center; color: white; border-radius: 20px; margin: 20px; }
+        .hero h1 { font-size: 3rem; animation: bounce 2s infinite; }
+        @keyframes bounce { 0%, 20%, 50%, 80%, 100% { transform: translateY(0); } 40% { transform: translateY(-10px); } 60% { transform: translateY(-5px); } }
+        .course-card { background: white; border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); transition: transform 0.3s; margin: 20px; }
+        .course-card:hover { transform: scale(1.05); }
+        .fun-fact { background: #ffeaa7; padding: 20px; border-radius: 15px; margin: 20px 0; text-align: center; }
+        .video-section { background: #55efc4; padding: 50px 0; }
+        .form-section { background: #fd79a8; padding: 50px 0; color: white; }
+        footer { background: #2d3436; color: white; text-align: center; padding: 20px; }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">🌟 MEI MATHS 🌟</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#videos">Videos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#enroll">Enroll</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Unlock the Magic of Maths! 🧮✨</h1>
+            <p>"Maths is not just numbers—it's the language of the universe!" From basics to advanced, let's make learning fun and exciting.</p>
+            <a href="#courses" class="btn btn-light btn-lg">Start Learning Now 🚀</a>
+        </div>
+    </section>
+
+    <!-- Fun Fact Section -->
+    <div class="container fun-fact">
+        <h3>Did You Know? 🤔</h3>
+        <p>The number 0 was invented in India! Maths has shaped the world—let's explore it together. 😊</p>
+    </div>
+
+    <!-- Courses Section -->
+    <section id="courses" class="container my-5">
+        <h2 class="text-center">Our Maths Courses 🎓</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="course-card p-3">
+                    <h5>Basic Maths 🍼</h5>
+                    <p>Addition, subtraction, shapes, and fun puzzles. Perfect for beginners!</p>
+                    <div class="progress mb-3">
+                        <div class="progress-bar bg-success" style="width: 100%"></div>
+                    </div>
+                    <a href="#" class="btn btn-primary">Explore Basics</a>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="course-card p-3">
+                    <h5>Intermediate Maths 🚀</h5>
+                    <p>Fractions, algebra, geometry—level up your skills!</p>
+                    <div class="progress mb-3">
+                        <div class="progress-bar bg-warning" style="width: 75%"></div>
+                    </div>
+                    <a href="#" class="btn btn-primary">Dive In</a>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="course-card p-3">
+                    <h5>Advanced Maths 🧠</h5>
+                    <p>Calculus, trigonometry, and beyond—challenge yourself!</p>
+                    <div class="progress mb-3">
+                        <div class="progress-bar bg-danger" style="width: 50%"></div>
+                    </div>
+                    <a href="#" class="btn btn-primary">Go Advanced</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Videos Section -->
+    <section id="videos" class="video-section">
+        <div class="container">
+            <h2 class="text-center">Watch & Learn 📹</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <iframe width="100%" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+                    <p>Fun Intro to Algebra (Placeholder Video)</p>
+                </div>
+                <div class="col-md-6">
+                    <iframe width="100%" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+                    <p>Geometry Adventures (Placeholder Video)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enrollment Form Section -->
+    <section id="enroll" class="form-section">
+        <div class="container text-center">
+            <h2>Join MEI MATHS Today! 📝</h2>
+            <p>Submit your name and class to get started. We'll send you personalized tips!</p>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSfuOWvklzhrxRFPo4tRt-eRaYuOE5FS4dJp579DCNdpbqpVpA/viewform?usp=dialog" class="btn btn-light btn-lg" target="_blank">Open Google Form 🌈</a>
+            <p class="mt-3">Or fill out the form below:</p>
+            <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfuOWvklzhrxRFPo4tRt-eRaYuOE5FS4dJp579DCNdpbqpVpA/viewform?embedded=true" width="640" height="959" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2023 MEI MATHS. Made with ❤️ to inspire maths lovers!</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
